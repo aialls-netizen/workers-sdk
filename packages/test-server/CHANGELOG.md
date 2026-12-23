@@ -1,5 +1,12 @@
 # @cloudflare/test-server
 
+## 0.3.3
+
+### Patch Changes
+
+- Updated dependencies [[`f6b0459`](https://github.com/cloudflare/workers-sdk/commit/f6b0459f8873115869248c14c3f6e3ddee627322)]:
+  - miniflare@5.20261217.2
+
 ## 0.3.2
 
 ### Patch Changes

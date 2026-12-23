@@ -1,5 +1,19 @@
 # wrangler
 
+## 4.177.1
+
+### Patch Changes
+
+- [#17563](https://github.com/cloudflare/workers-sdk/pull/17563) [`0825052`](https://github.com/cloudflare/workers-sdk/commit/0825052f8c6c2678a4cdc66ffa3114b4f2702742) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Include the domain in the catch-all follow-up command printed by `wrangler email routing rules list`
+  
+  The hint printed for the catch-all rule suggested `wrangler email routing rules get catch-all`, which fails because `rules get` needs both a domain and a rule ID. It now prints a command that works when copied as-is, such as `wrangler email routing rules get example.com catch-all`.
+
+- [#17755](https://github.com/cloudflare/workers-sdk/pull/17755) [`86b4249`](https://github.com/cloudflare/workers-sdk/commit/86b424997ab25e68e4d3977555f1bcd1515ea0a7) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Fix `wrangler pages download config` writing an invalid `placement` when the API returns an empty one
+  
+  Previously, if a Pages project's deployment configuration had an empty `placement` object, the generated Wrangler configuration file would contain a `placement` section with no `mode`, which Wrangler then rejected when reading the file. An empty `placement` is now treated the same as no placement.
+- Updated dependencies [[`f6b0459`](https://github.com/cloudflare/workers-sdk/commit/f6b0459f8873115869248c14c3f6e3ddee627322)]:
+  - miniflare@5.20261217.2
+
 ## 4.177.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # miniflare
 
+## 5.20261217.2
+
+### Patch Changes
+
+- [#17794](https://github.com/cloudflare/workers-sdk/pull/17794) [`f6b0459`](https://github.com/cloudflare/workers-sdk/commit/f6b0459f8873115869248c14c3f6e3ddee627322) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Handle errors on the inspector proxy's connection to the runtime
+  
+  The inspector proxy now handles errors on its WebSocket to the runtime, such as a connection reset as the runtime shuts down, instead of letting them surface as an uncaught exception.
+
 ## 5.20261217.1
 
 ### Minor Changes
